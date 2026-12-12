@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshCart - Grocery Delivery</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🥬 FreshCart</h1>
+        <p>Fresh groceries delivered to your doorstep</p>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#categories">Categories</a>
+            <a href="#products">Products</a>
+            <a href="#deals">Deals</a>
+            <a href="#cart">Cart 🛒</a>
+            <a href="#checkout">Checkout</a>
+            <a href="#orderTracking">Track Order</a>
+            <a href="#orderHistory">Order History</a>
+            <a href="#admin">Admin</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="home" class="hero">
+            <h2>Fresh Groceries, Happy Living!</h2>
+            <p>Shop your daily essentials at affordable prices.</p>
+            <a href="#products" class="shop-btn">Shop Now</a>
+        </section>
+
+        <section id="categories">
+            <h2>Shop by Category</h2>
+
+            <div class="category-list">
+                <button>All</button>
+                <button>Fruits</button>
+                <button>Vegetables</button>
+                <button>Dairy</button>
+                <button>Bakery</button>
+                <button>Beverages</button>
+                <button>Groceries</button>
+            </div>
+        </section>
+
+        <section id="products">
+            <h2>Our Products</h2>
+
+            <input type="text" id="searchInput"
+                   placeholder="Search for groceries...">
+
+            <div id="productList" class="product-list">
+                <!-- Products will appear here -->
+            </div>
+        </section>
+
+        <section id="deals">
+            <h2>Today's Deals</h2>
+            <div class="deal-card">
+                <h3>FreshCart Special – 10% OFF</h3>
+                <p>Use code <strong>FRESH10</strong> for 10% off your order.</p>
+                <div class="coupon-row">
+                    <label class="sr-only" for="couponCode">Enter coupon code</label>
+                    <input type="text" id="couponCode" placeholder="Enter coupon code (e.g. FRESH10)" autocomplete="off">
+                    <button type="button" id="applyDealBtn">Apply Coupon</button>
+                </div>
+                <p id="dealMessage" aria-live="polite">No deal applied.</p>
+            </div>
+        </section>
+
+        <section id="cart">
+            <h2>Your Shopping Cart 🛒</h2>
+
+            <div id="cartItems">
+                Your cart is empty.
+            </div>
+
+            <h3>Total: ₹<span id="cartTotal">0</span></h3>
+
+            <button id="checkoutBtn">Proceed to Checkout</button>
+            <button id="clearCartBtn" type="button">Clear Cart</button>
+        </section>
+
+        <section id="checkout">
+            <h2>Delivery Details</h2>
+
+            <form id="checkoutForm">
+
+                <input type="text" id="customerName"
+                       placeholder="Your Name" required>
+
+                <input type="tel" id="phone"
+                       placeholder="Phone Number" required>
+
+                <textarea id="address"
+                          placeholder="Delivery Address" required></textarea>
+
+                <label>Select Delivery Date:</label>
+                <input type="date" id="deliveryDate" required>
+
+                <label>Select Delivery Time:</label>
+                <select id="deliveryTime" required>
+                    <option value="">Choose a time slot</option>
+                    <option>9 AM - 12 PM</option>
+                    <option>12 PM - 3 PM</option>
+                    <option>3 PM - 6 PM</option>
+                    <option>6 PM - 9 PM</option>
+                </select>
+
+                <button type="submit">Place Order</button>
+
+            </form>
+        </section>
+        <section id="orderTracking">
+            <h2>Order Tracking</h2>
+            <div class="tracking-box">
+                <input type="text" id="trackingOrderId" placeholder="Enter your Order ID">
+                <button type="button" id="trackOrderBtn">Track Order</button>
+                <div id="trackingResult" aria-live="polite"></div>
+            </div>
+        </section>
+
+        <section id="admin">
+            <h2>Admin Dashboard</h2>
+            <div class="admin-summary">
+                <p>Total Orders: <strong id="adminOrderCount">0</strong></p>
+                <p>Total Sales: <strong id="adminSales">₹0</strong></p>
+            </div>
+            <div id="adminOrders"></div>
+        </section>
+
+        <!-- ORDER HISTORY SECTION -->
+<section id="orderHistory" class="container">
+    <h2>My Order History</h2>
+
+    <button id="clearOrderHistoryBtn" type="button">
+        Clear Order History
+    </button>
+
+    <div id="orderHistoryList">
+        <p>No orders placed yet.</p>
+    </div>
+</section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 FreshCart | Grocery Delivery App</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

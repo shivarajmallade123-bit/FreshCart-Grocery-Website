@@ -1,0 +1,53 @@
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:Arial,sans-serif; background:#f5f8f4; color:#333; line-height:1.5; }
+header { background:#238b45; color:white; text-align:center; padding:22px; }
+header h1 { font-size:32px; margin-bottom:8px; }
+nav { margin-top:18px; display:flex; justify-content:center; flex-wrap:wrap; gap:8px 18px; }
+nav a { color:white; text-decoration:none; font-weight:bold; }
+nav a:hover { text-decoration:underline; }
+.hero { text-align:center; padding:75px 20px; background:#e1f4df; }
+.hero h2 { font-size:32px; color:#238b45; margin-bottom:15px; }
+.hero p { margin-bottom:25px; }
+.shop-btn { display:inline-block; background:#238b45; color:white; padding:12px 25px; border-radius:6px; text-decoration:none; }
+section { padding:40px 8%; }
+section h2 { text-align:center; margin-bottom:25px; color:#238b45; }
+.category-list { display:flex; justify-content:center; flex-wrap:wrap; gap:15px; }
+.category-list button { background:white; border:1px solid #238b45; color:#238b45; padding:13px 25px; border-radius:25px; cursor:pointer; }
+.category-list button:hover { background:#238b45; color:white; }
+#searchInput { display:block; width:100%; max-width:500px; margin:0 auto 30px; padding:13px; border:1px solid #ccc; border-radius:6px; }
+.product-list { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:20px; }
+.product-card,.deal-card,.order-card,.status-card { background:white; padding:20px; border-radius:10px; box-shadow:0 2px 8px #ddd; }
+.product-card { text-align:center; }
+.product-card img { width:100%; height:140px; object-fit:contain; }
+.product-card h3 { margin:12px 0; }
+.product-card p { margin:8px 0; }
+button,#checkoutForm button { background:#238b45; color:white; border:0; padding:11px 20px; border-radius:5px; cursor:pointer; margin:6px 4px 0 0; }
+button:disabled { background:#999; cursor:not-allowed; }
+#cartItems { background:white; padding:20px; border-radius:8px; }
+#cart h3 { margin-top:20px; }
+#checkoutForm { max-width:500px; margin:auto; display:flex; flex-direction:column; gap:15px; }
+#checkoutForm input,#checkoutForm textarea,#checkoutForm select,#adminOrders select,#trackingOrderId { padding:13px; border:1px solid #ccc; border-radius:5px; font-size:15px; }
+#checkoutForm textarea { height:100px; }
+#checkoutForm label { font-weight:bold; }
+.deal-card,.tracking-box,.admin-summary { max-width:650px; margin:auto; text-align:center; }
+.deal-card h3 { color:#238b45; margin-bottom:8px; }
+#dealMessage { margin-top:10px; }
+#trackingOrderId { width:min(100%,380px); }
+#trackingResult { margin-top:18px; }
+.status-card { text-align:left; }
+.admin-summary { display:flex; justify-content:center; gap:30px; flex-wrap:wrap; margin-bottom:20px; padding:15px; background:#e1f4df; border-radius:8px; }
+#adminOrders { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:15px; }
+#adminOrders .order-card { margin:0; }
+#orderHistory { padding:40px 20px; }
+#orderHistory h2 { text-align:center; margin-bottom:25px; }
+.order-card { border:1px solid #ddd; margin-bottom:20px; }
+.order-card h3 { color:#2e7d32; margin-bottom:15px; }
+.order-card h4 { margin-top:15px; }
+.order-card p { margin:8px 0; }
+.order-card ul { padding-left:25px; }
+footer { background:#238b45; color:white; text-align:center; padding:20px; }
+@media(max-width:600px) { nav a { margin:5px; } .hero h2 { font-size:25px; } section { padding:30px 5%; } .admin-summary { gap:10px; } }
+
+.coupon-row { display:flex; justify-content:center; align-items:center; gap:8px; flex-wrap:wrap; margin:14px 0; }
+#couponCode { width:min(100%,320px); padding:12px; border:1px solid #ccc; border-radius:5px; font-size:15px; }
+.sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
